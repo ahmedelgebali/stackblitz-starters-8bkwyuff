@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Petals Flower Shop - About Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-img">
+                <i class="fas fa-seedling"></i>
+            </div>
+            <h1>Sweet Petals</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="events.html">Events</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="content-card">
+                <h1>About Sweet Petals</h1>
+                <p>Sweet Petals Flower Shop has been bringing beauty and joy to our community since 2010. We specialize in fresh, artistic floral arrangements for every occasion. Our team of skilled florists is passionate about creating stunning designs that exceed expectations.</p>
+            </div>
+
+            <div class="content-card">
+                <h2>Business Hours</h2>
+                <ul class="hours-list">
+                    <li><span class="day">Monday - Friday:</span> <span>9:00 AM - 7:00 PM</span></li>
+                    <li><span class="day">Saturday:</span> <span>10:00 AM - 6:00 PM</span></li>
+                    <li><span class="day">Sunday:</span> <span>11:00 AM - 4:00 PM</span></li>
+                </ul>
+            </div>
+
+            <div class="contact-form">
+                <h2 style="border: none; text-align: center;">Custom Orders</h2>
+
+                <form id="customOrderForm">
+                    <div class="form-group">
+                        <label class="required">Full Name:</label>
+                        <input type="text" id="orderName" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="required">Email:</label>
+                        <input type="email" id="orderEmail" required placeholder="your@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone:</label>
+                        <input type="tel" id="orderPhone" placeholder="(555) 123-4567">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="required">Custom Order Details:</label>
+                        <textarea id="orderDetails" rows="5" required placeholder="Describe your custom order..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Delivery Date:</label>
+                        <input type="date" id="orderDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Special Instructions:</label>
+                        <textarea id="orderInstructions" rows="3" placeholder="Any special requests?"></textarea>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="button" class="btn" onclick="saveCustomOrder()">Submit Order</button>
+                        <button type="reset" class="btn btn-secondary">Clear</button>
+                    </div>
+                </form>
+
+                <div class="storage-info">
+                    <h4><i class="fas fa-database"></i> localStorage - Saved Custom Orders</h4>
+                    <pre id="localStorageDisplay">No saved orders</pre>
+                    <button class="btn btn-secondary" onclick="loadLastOrder()" style="margin-top: 0.5rem;">
+                        <i class="fas fa-redo"></i> Load Last Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sweet Petals</h3>
+                <p>Bringing beauty to your life one flower at a time.</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Flower Lane, Bloomington</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Subscribe to Newsletter</h3>
+                <form onsubmit="event.preventDefault(); alert('Thank you for subscribing.');">
+                    <input type="email" placeholder="Your email address" style="margin-bottom: 1rem;" required>
+                    <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+                </form>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sweet Petals Flower Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="orders.js"></script>
+</body>
+</html>
